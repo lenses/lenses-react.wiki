@@ -1,7 +1,3 @@
-```
-DRAFT: SECTION IN PROGRESS
-```
-
 Help us build the Lenses component library.
 
 Below this our 'wish list.'
