@@ -1,8 +1,7 @@
 ```
 DRAFT: SECTION IN PROGRESS
 ```
-Please list any component that you would like to contribute and that is not already on our [Wish List](https://github.com/lenses/lenses-react/wiki/New-Component-Wish-List).  
-With each listing, please include your gh handle, a link to your component's repo, and a brief description.
+Please list any component that you would like to contribute and that is not already on our [Wish List](https://github.com/lenses/lenses-react/wiki/New-Component-Wish-List). With each listing, please include your gh handle, a link to your component's repo, and a brief description.
 
 example text to copy & paste:  
 
