@@ -1,5 +1,12 @@
-Welcome to the lenses-react wiki!
+# New Component Wish List
+
+```
+DRAFT: SECTION IN PROGRESS
+```
+
+We are looking for community contributed components to build up the Lenses library.
 
 
-
-helen's edit 1
+Below are several suggestions of components on our 'wish list.'
+If you would like to work on a component, **please claim it by**
+...
