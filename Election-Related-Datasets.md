@@ -47,32 +47,33 @@ The Constituency-Level Elections Archive (CLEA) is a repository of detailed elec
 
 
 
-##US Elections Project
-U Florida
-http://www.electproject.org/
+##US Elections Project  
+University of Florida  
+source: http://www.electproject.org/  
+public: yes  
 
 The United States Elections Project is an information source for the United States electoral system.  The mission of the project is to provide timely and accurate election statistics, electoral laws, research reports, and other useful information regarding the United States electoral system. By providing this information, the project seeks to inform the people of the United States on how their electoral system works, how it may be improved, and how they can participate in it.
 
-public: yes
 
-##CQ Press 
-Congressional Quarterly, Sage Publications
-http://library.cqpress.com/elections/download-data.php
-
+##CQ Press  
+Congressional Quarterly, Sage Publications  
+source: http://library.cqpress.com/elections/download-data.php  
 public: yes
 
 
 ##CPS 
-Census.gov > Current Population Survey (CPS) > Voting and Registration
-https://www.census.gov/hhes/www/socdemo/voting/index.html
+Census.gov > Current Population Survey (CPS) > Voting and Registration  
+site: https://www.census.gov/hhes/www/socdemo/voting/index.html  
+public: Yes  
 
 Information on reported voting and registration by various demographic and socioeconomic characteristics is collected for the nation in November of Congressional and Presidential election years in the Current Population Survey (CPS). The CPS is a monthly survey of about 50,000 households conducted by the Bureau of the Census for the Bureau of Labor Statistics. The CPS is the primary source of information on the labor force characteristics of the U.S. population. The voting supplement does not provide estimates of partisanship, such as what candidate a voter supported or what political party a voter aligned themselves with.
 
-public: Yes
 
-##Harvard Election Data Archive
-http://projects.iq.harvard.edu/eda/pages/about
+
+##Harvard Election Data Archive  
+site: http://projects.iq.harvard.edu/eda/pages/about  
+public: yes  
 
 This archive contains data on election results, voting behavior, and electoral politics, with particular focus on the United States.   The core data for the archive are state, county and district level election returns for all recent state and federal elections in the United States.
 
-public: yes
+
