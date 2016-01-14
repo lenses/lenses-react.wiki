@@ -12,7 +12,7 @@ example text to copy & paste:
 
 ***
 
-**Basic Descriptive Stats**
+**Basic Descriptive Stats Component**
 * Claimed by: helencarey
 * Description: this component will provide a basic stats summary (mean, median, mode, count) on a data column  
-** SD, range,  & variance can come later...
+** SD, range, & variance can come later...
