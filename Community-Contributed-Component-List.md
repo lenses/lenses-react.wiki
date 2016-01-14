@@ -3,14 +3,14 @@ Please list any component that you would like to contribute and that is not alre
 example text to copy & paste:  
 
 **Name of new component**
-* Claimed by:
+* Made by:
 * Repo URL:
 * Description:
 
 ***
 
 **Basic Descriptive Stats Component**
-* Claimed by: helencarey
+* Made by: helencarey
 * Repo URL: TBA (not started yet)
 * Description: this component will provide a basic stats summary (mean, median, mode, count) on a data column  
   * SD, range, & variance can come later...
