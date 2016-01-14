@@ -8,7 +8,7 @@ We are looking for community contributed components to build up the Lenses libra
 Below this our 'wish list.'
 If you would like to work on a component from the wish list, **please claim it by listing your github handle and a link to the component's repo under the wish list item heading. Also briefly describe your plans for developing this component.**
 
-example to copy & paste:  
+example text to copy & paste:  
  * Claimed by:
  * Repo URL: 
  * Description:
