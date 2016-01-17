@@ -14,7 +14,7 @@ example text to copy & paste:
 
 ##### Line Graph
  * Claimed by: helencarey
- * Repo URL: https://github.com/helencarey/lenses-react_hc/tree/lineChart2
+ * Repo URL: https://github.com/helencarey/lenses-react_hc/tree/hc_lineGraph
  * Description: use google charts API to create a comp similar to [this](https://google-developers.appspot.com/chart/interactive/docs/gallery/linechart)
   
 ##### Scatterplot
