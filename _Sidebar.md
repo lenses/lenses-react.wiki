@@ -1,6 +1,6 @@
 ## Contributing
 * [How to Contribute] (https://github.com/lenses/lenses-react/wiki) 
-* [Contributing FAQs]()
+* [Contributing FAQs](https://github.com/lenses/lenses-react/wiki/FAQs-about-Contributing-to-Lenses)
 
 ## [Lenses Component List]()
 
