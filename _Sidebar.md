@@ -1,5 +1,3 @@
-[Home](https://github.com/lenses/lenses-react/wiki)
-
 ## Contributing
 * [How to Contribute] () 
 * [Contributing FAQs]()
