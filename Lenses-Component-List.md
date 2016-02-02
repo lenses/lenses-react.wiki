@@ -28,7 +28,7 @@ Input components bring data into Lenses.
 
 ##MAPS | [Planning Page](https://github.com/lenses/lenses-react/wiki/%23-Maps-&-Geo-Data-Planning-Page)
 These components help you work with geo data.
-* [Map]<url needed> (status: open) 
+* [Map]<url needed> (status: in progress) 
 
 ***
 
