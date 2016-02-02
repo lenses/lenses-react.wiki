@@ -2,7 +2,7 @@
 
 ***
 
-##CHARTS & GRAPHS |  [Planning Page](01_charts&graphs.md)
+##CHARTS & GRAPHS |  [Planning Page](https://github.com/lenses/lenses-react/wiki/Charts-&-Graphs-Planing-Page)
 These components perform basic graphing functions.
 
 * [Bar Chart](https://github.com/helencarey/lenses-react_hc/wiki/Bar-Charts-Planning-Page) (status: pulled)
