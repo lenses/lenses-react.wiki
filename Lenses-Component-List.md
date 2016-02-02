@@ -5,11 +5,11 @@
 ##CHARTS & GRAPHS |  [Planning Page](https://github.com/lenses/lenses-react/wiki/Charts-&-Graphs-Planing-Page)
 These components perform basic graphing functions.
 
-* [Bar Chart](https://github.com/helencarey/lenses-react_hc/wiki/Bar-Charts-Planning-Page) (status: pulled)
-* [Pie Chart](https://github.com/helencarey/lenses-react_hc/wiki/Pie-Charts-Planning-Page) (status: pulled)
-* [Line Graphs](https://github.com/helencarey/lenses-react_hc/wiki/Line-Graphs-Planning-Page) (status: in progress)
-* [Scatterplot]()  (status: in progress) 
-* [Histogram]() (status: in progress) 
+* [Bar Chart]<need gh url> (status: pulled)
+* [Pie Chart]<need gh url> (status: pulled)
+* [Line Graphs](https://github.com/helencarey/lenses-react_hc/tree/hc_lineGraph) (status: in progress)
+* [Scatterplot]<need gh url>  (status: in progress) 
+* [Histogram]<need gh url> (status: in progress) 
 
 
 ***
