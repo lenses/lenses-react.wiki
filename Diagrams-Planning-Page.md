@@ -1,5 +1,4 @@
-[Return to Component List](00_README.md)
-# Diagrams
+[Return to Component List](https://github.com/lenses/lenses-react/wiki/Lenses-Component-List)
 
 ## Idea Log
 * Heat Map (status: open) 
