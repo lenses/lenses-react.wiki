@@ -7,7 +7,7 @@ These components perform basic graphing functions.
 
 * [Bar Chart]<need gh url> (status: pulled)
 * [Pie Chart]<need gh url> (status: pulled)
-* [Line Graph](https://github.com/helencarey/lenses-react_hc/tree/hc_lineGraph) (status: in progress)
+* [Line Graph](https://github.com/lenses/lenses-react/wiki/Charts-&-Graphs-Planing-Page#line-graph) (status: in progress)
 * [Scatterplot]<need gh url>  (status: in progress) 
 * [Histogram]<need gh url> (status: in progress) 
 
