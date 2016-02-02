@@ -1,1 +1,38 @@
-sadfsadf
+[Return to Component List](00_README.md)
+
+
+## Idea Log
+* Bubble Chart 
+* Donut Chart
+* Area Chart
+* Box & Whisker
+
+***
+## Claimed Components
+````
+COPY & PASTE TEMPLATE FOR CLAIMING COMPONENTS
+
+### Name of Component
+**Made by:** (your gh handle)  
+**Status:** (in progress | pulled)  
+**Date Claimed** 
+**Repo URL:** (url of your development fork. Any instructions for using your component should be written in the README of your repo.)  
+**Description:**   
+OPTIONAL **Questions:** (any thing that you would like to ask of the group)
+```
+
+### Bar Chart
+**Made by:** kareemamin   
+**Status:** in progress   
+**Date Claimed** 1/28/16   
+**Repo URL:**    
+**Description:** made w/ gCharts api.
+
+
+### Pie Chart
+**Made by:** kareemamin   
+**Status:** in progress   
+**Date Claimed** 1/28/16   
+**Repo URL:**    
+**Description:** made w/ gCharts api.
+
