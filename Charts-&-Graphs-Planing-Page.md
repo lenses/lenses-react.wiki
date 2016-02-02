@@ -1,4 +1,4 @@
-[Return to Component List](00_README.md)
+[Return to Component List](https://github.com/lenses/lenses-react/wiki/Lenses-Component-List)
 
 
 ## Idea Log
