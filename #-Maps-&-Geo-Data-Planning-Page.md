@@ -1,8 +1,7 @@
-[Return to Component List](00_README.md)
-
-# Maps & Geo Data
+[Return to Component List](https://github.com/lenses/lenses-react/wiki/Lenses-Component-List)
 
 ## Idea Log
+* nothing here yet
 
 ## Claimed Components
 ````
