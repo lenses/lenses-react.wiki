@@ -9,7 +9,7 @@ Here are several suggestions to help you get started.
 Visit **[www.makelenses.com](www.makelenses.com)**.  
 Create a Lens.  Explore Lenses components. 
 
-### 1.2 Review the Lenses [Component List](#)
+### 1.2 Review the Lenses [Component List] (https://github.com/lenses/lenses-react/wiki/Lenses-Component-List)
 This page lists Lenses components that have been _**completed**_ or are currently _**in development**_.  The Component List provides users with a directory of Lenses components that can be connected to the Lenses App via the 'Add New Component' button, and is an important part of our shared documentation efforts.
 
 ### 1.3 Check out the component Planning Pages
