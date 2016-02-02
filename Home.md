@@ -21,7 +21,7 @@ After reviewing the Component List and Planning Pages, choose a component that y
 To Claim a Component:
 
 1. Add your component as entry on the Component List Page  
-```[component name](link to your repo)(development status)```
+```[component name](link to your component's Planning Page entry)(development status)```
  
 2. Document your component in the appropriate Planning Page by:
  * Copying the 'Claimed Components' template
