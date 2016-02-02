@@ -32,7 +32,7 @@ OPTIONAL **Questions:** (any thing that you would like to ask of the group)
 **Made by:** helencarey   
 **Status:** in progress    
 **Date Claimed** 2/1/16   
-**Repo URL:**  
+**Repo URL:** https://github.com/helencarey/lenses-react_hc/tree/hc_dev  
 **Description:** made w/ gCharts api   
 
 ### Line Graph  
