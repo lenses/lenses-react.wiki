@@ -1,4 +1,4 @@
-Charts & Graphs --|-- Data Tools --|-- Inputs & APIs --|-- Maps --|-- Diagrams --|-- Misc
+[Charts & Graphs](https://github.com/lenses/lenses-react/wiki/Lenses-Component-List#charts--graphs---planning-page) --|-- [Data Tools](https://github.com/lenses/lenses-react/wiki/Lenses-Component-List#data-tools---planning-page) --|-- [Inputs & APIs](https://github.com/lenses/lenses-react/wiki/Lenses-Component-List#inputs--apis--planning-page) --|-- [Maps](https://github.com/lenses/lenses-react/wiki/Lenses-Component-List#maps--planning-page) --|-- [Diagrams](https://github.com/lenses/lenses-react/wiki/Lenses-Component-List#diagrams--planning-page) --|-- [Misc](https://github.com/lenses/lenses-react/wiki/Lenses-Component-List#miscfancy-stuff--planning-page)
 
 ***
 
