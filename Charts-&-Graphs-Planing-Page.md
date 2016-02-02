@@ -30,17 +30,17 @@ OPTIONAL **Questions:** (any thing that you would like to ask of the group)
 
 ### Histogram   
 **Made by:** helencarey   
-**Status:** (in progress)     
+**Status:** in progress    
 **Date Claimed** 2/1/16   
 **Repo URL:**  
-**Description:** made w/ gCharts api
+**Description:** made w/ gCharts api   
 
-### Line Graph
-**Made by:** helencarey
-**Status:** (in progress)  
-**Date Claimed** 2/1/16
-**Repo URL:** 
-**Description:** made w/ gCharts api
+### Line Graph  
+**Made by:** helencarey  
+**Status:** in progress  
+**Date Claimed** 2/1/16  
+**Repo URL:**   
+**Description:** made w/ gCharts api  
 
 ### Pie Chart
 **Made by:** kareemamin   
@@ -49,12 +49,12 @@ OPTIONAL **Questions:** (any thing that you would like to ask of the group)
 **Repo URL:**    
 **Description:** made w/ gCharts api
 
-### Scatterplot
-**Made by:** helencarey
-**Status:** (in progress)  
-**Date Claimed** 2/1/16
-**Repo URL:** 
-**Description:** made w/ gCharts api
+### Scatterplot   
+**Made by:** helencarey  
+**Status:** in progress    
+**Date Claimed** 2/1/16  
+**Repo URL:**   
+**Description:** made w/ gCharts api  
 
 
 
