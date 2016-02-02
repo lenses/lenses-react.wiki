@@ -1,4 +1,4 @@
-Charts & Graphs  |||  Data Tools  |||  Inputs & APIs  |||  Maps  |||  Diagrams  |||  Misc
+Charts & Graphs --|-- Data Tools --|-- Inputs & APIs --|-- Maps --|-- Diagrams --|-- Misc
 
 ***
 
