@@ -8,8 +8,8 @@ These components perform basic graphing functions.
 * [Bar Chart](https://github.com/helencarey/lenses-react_hc/wiki/Bar-Charts-Planning-Page) (status: pulled)
 * [Pie Chart](https://github.com/helencarey/lenses-react_hc/wiki/Pie-Charts-Planning-Page) (status: pulled)
 * [Line Graphs](https://github.com/helencarey/lenses-react_hc/wiki/Line-Graphs-Planning-Page) (status: in progress)
-* [Scatterplot](https://github.com/helencarey/lenses-react_hc/wiki/Scatterplots-Planning-Page)  (status: open) 
-* [Histogram](https://github.com/helencarey/lenses-react_hc/wiki/Histogram-Planning-Page)  (status: open)  
+* [Scatterplot](https://github.com/helencarey/lenses-react_hc/wiki/Scatterplots-Planning-Page)  (status: in progress) 
+* [Histogram](https://github.com/helencarey/lenses-react_hc/wiki/Histogram-Planning-Page)  (status: in progress) 
 
 
 ***
